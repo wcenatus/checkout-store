@@ -1,0 +1,21 @@
+{
+  "name": "checkout-store",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 4500",
+    "build": "next build",
+    "start": "next start -p 4500"
+  },
+  "dependencies": {
+    "next": "catalog:runtime",
+    "react": "catalog:runtime",
+    "react-dom": "catalog:runtime"
+  },
+  "devDependencies": {
+    "@types/node": "catalog:types",
+    "@types/react": "catalog:development",
+    "@types/react-dom": "catalog:development",
+    "typescript": "catalog:development"
+  }
+}
